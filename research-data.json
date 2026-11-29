@@ -199,7 +199,7 @@
   },
   {
     "id": "visor-publico",
-    "url": "https://superlative-kulfi-71bdd1.netlify.app/",
+    "url": "https://visor-publico-carabaya-mw4cpkfo.netlify.app/",
     "documentationPending": false,
     "status": "prototype",
     "es": {
@@ -330,7 +330,7 @@
       "date": "",
       "scope": "Perú. Registros históricos DATASS de 2018 a 2025.",
       "context": "Investigación predictiva longitudinal con evaluación temporal retrospectiva.",
-      "sourceNote": "Manuscrito en revisión. El documento completo no tiene un enlace público en este portafolio.",
+      "sourceNote": "Trabajo en revisión editorial.",
       "intro": "Uso de aprendizaje automático para ordenar sistemas rurales de agua según el riesgo de registrar infraestructura vulnerable en el diagnóstico del año siguiente.",
       "sections": [
         [
@@ -357,7 +357,7 @@
       "date": "",
       "scope": "Peru. Historical DATASS records from 2018 to 2025.",
       "context": "Longitudinal predictive research with retrospective temporal evaluation.",
-      "sourceNote": "Manuscript under review. The full document has no public link in this portfolio.",
+      "sourceNote": "Work undergoing editorial review.",
       "intro": "Using machine learning to rank rural water systems by the risk of vulnerable infrastructure at the following year’s recorded assessment.",
       "sections": [
         [
@@ -391,7 +391,7 @@
       "date": "",
       "scope": "Centros poblados rurales del Perú. DATASS 2018 a 2025.",
       "context": "Análisis de cloración y apoyo de las Áreas Técnicas Municipales.",
-      "sourceNote": "Ficha basada en el trabajo de tesis y sus análisis disponibles. Documento completo sin enlace público.",
+      "sourceNote": "Trabajo en revisión editorial.",
       "intro": "Estudio de la relación entre supervisión municipal del prestador y práctica de cloración, considerando las diferencias entre centros poblados y la continuidad de los registros.",
       "sections": [
         [
@@ -418,7 +418,7 @@
       "date": "",
       "scope": "Rural settlements in Peru. DATASS 2018 to 2025.",
       "context": "Analysis of chlorination and municipal technical unit support.",
-      "sourceNote": "Overview based on the thesis work and available analyses. Full document without a public link.",
+      "sourceNote": "Work undergoing editorial review.",
       "intro": "A study of the relationship between municipal supervision of providers and chlorination practice, accounting for differences between settlements and continuity of records.",
       "sections": [
         [
@@ -452,7 +452,7 @@
       "date": "",
       "scope": "Centros poblados rurales y establecimientos de salud del Perú.",
       "context": "Análisis espacial y longitudinal de información sanitaria y DATASS.",
-      "sourceNote": "Resultados preliminares. El manuscrito completo aún no tiene un enlace público en este portafolio.",
+      "sourceNote": "Trabajo en revisión editorial.",
       "intro": "Investigación sobre la relación entre condiciones de agua y saneamiento y EDAS, con asignación espacial de los reportes sanitarios a centros poblados.",
       "sections": [
         [
@@ -479,7 +479,7 @@
       "date": "",
       "scope": "Rural settlements and health facilities in Peru.",
       "context": "Spatial and longitudinal analysis of health reports and DATASS.",
-      "sourceNote": "Preliminary findings. The full manuscript has no public link in this portfolio yet.",
+      "sourceNote": "Work undergoing editorial review.",
       "intro": "Research on water and sanitation conditions and diarrhoeal diseases, using spatial allocation of health reports to settlements.",
       "sections": [
         [
