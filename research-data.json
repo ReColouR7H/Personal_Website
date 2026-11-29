@@ -12,10 +12,22 @@
       "context": "Experiencia de Water For People en sistemas rurales de agua.",
       "intro": "Un análisis de las condiciones que permiten sostener la cloración en los sistemas rurales de agua de Asunción, Cascas y Reque.",
       "sections": [
-        ["Pregunta de investigación", "¿Qué factores están asociados con una cloración adecuada y qué medidas pueden mejorar su continuidad en los sistemas rurales estudiados? La nota examina la gestión comunitaria y las restricciones operativas que enfrentan los prestadores."],
-        ["Datos y metodología", "El estudio combina información de Water For People y DATASS para el periodo 2021 a 2025. La muestra final comprende 549 observaciones. Se estima una regresión logística ponderada por número de hogares, con errores agrupados por comunidad. Las entrevistas a operadores y personal de las Áreas Técnicas Municipales complementan el análisis estadístico."],
-        ["Hallazgos", "El monitoreo de la calidad del agua realizado por las JASS presenta la asociación más consistente con una cloración adecuada. El informe reporta odds ratios de hasta 12; esta medida compara las odds del resultado y no significa que la probabilidad se multiplique por doce. Las cuotas que cubren los costos operativos favorecen la continuidad del abastecimiento de insumos. Los testimonios muestran dificultades de dosificación y resistencias al sabor y olor del agua clorada."],
-        ["Aplicación a políticas públicas", "Las recomendaciones priorizan el monitoreo comunitario, el financiamiento de la operación y el acompañamiento técnico permanente. La entrega de cloro requiere seguimiento para sostener su uso. Los resultados corresponden a los distritos estudiados y describen asociaciones; no constituyen una evaluación causal ni una estimación representativa de todo el Perú."]
+        [
+          "Pregunta de investigación",
+          "¿Qué factores están asociados con una cloración adecuada y qué medidas pueden mejorar su continuidad en los sistemas rurales estudiados? La nota examina la gestión comunitaria y las restricciones operativas que enfrentan los prestadores."
+        ],
+        [
+          "Datos y metodología",
+          "El estudio combina información de Water For People y DATASS para el periodo 2021 a 2025. La muestra final comprende 549 observaciones. Se estima una regresión logística ponderada por número de hogares, con errores agrupados por comunidad. Las entrevistas a operadores y personal de las Áreas Técnicas Municipales complementan el análisis estadístico."
+        ],
+        [
+          "Hallazgos",
+          "El monitoreo de la calidad del agua realizado por las JASS presenta la asociación más consistente con una cloración adecuada. El informe reporta odds ratios de hasta 12; esta medida compara las odds del resultado y no significa que la probabilidad se multiplique por doce. Las cuotas que cubren los costos operativos favorecen la continuidad del abastecimiento de insumos. Los testimonios muestran dificultades de dosificación y resistencias al sabor y olor del agua clorada."
+        ],
+        [
+          "Aplicación a políticas públicas",
+          "Las recomendaciones priorizan el monitoreo comunitario, el financiamiento de la operación y el acompañamiento técnico permanente. La entrega de cloro requiere seguimiento para sostener su uso. Los resultados corresponden a los distritos estudiados y describen asociaciones; no constituyen una evaluación causal ni una estimación representativa de todo el Perú."
+        ]
       ]
     },
     "en": {
@@ -26,10 +38,22 @@
       "context": "Water For People’s experience with rural water systems.",
       "intro": "An analysis of the conditions that sustain chlorination in rural water systems in Asunción, Cascas and Reque.",
       "sections": [
-        ["Research question", "Which factors are associated with adequate chlorination, and which measures could improve its continuity in the rural systems studied? The note examines community management and the operational constraints faced by service providers."],
-        ["Data and methods", "The study combines Water For People records with DATASS data for 2021 to 2025. The final sample contains 549 observations. It uses logistic regression weighted by household counts, with standard errors clustered by community. Interviews with operators and municipal technical staff complement the statistical analysis."],
-        ["Findings", "Water quality monitoring by community water boards, known as JASS, shows the most consistent association with adequate chlorination. Reported odds ratios reach 12; this compares outcome odds and does not mean that the probability increases twelvefold. Fees that cover operating costs support continued access to supplies. Interviews identify dosing difficulties and resistance to the taste and smell of chlorinated water."],
-        ["Policy relevance", "The recommendations prioritise community monitoring, operating finance and ongoing technical support. Chlorine provision requires follow-up to sustain its use. Findings describe associations in the districts studied; they do not provide causal estimates or nationally representative results."]
+        [
+          "Research question",
+          "Which factors are associated with adequate chlorination, and which measures could improve its continuity in the rural systems studied? The note examines community management and the operational constraints faced by service providers."
+        ],
+        [
+          "Data and methods",
+          "The study combines Water For People records with DATASS data for 2021 to 2025. The final sample contains 549 observations. It uses logistic regression weighted by household counts, with standard errors clustered by community. Interviews with operators and municipal technical staff complement the statistical analysis."
+        ],
+        [
+          "Findings",
+          "Water quality monitoring by community water boards, known as JASS, shows the most consistent association with adequate chlorination. Reported odds ratios reach 12; this compares outcome odds and does not mean that the probability increases twelvefold. Fees that cover operating costs support continued access to supplies. Interviews identify dosing difficulties and resistance to the taste and smell of chlorinated water."
+        ],
+        [
+          "Policy relevance",
+          "The recommendations prioritise community monitoring, operating finance and ongoing technical support. Chlorine provision requires follow-up to sustain its use. Findings describe associations in the districts studied; they do not provide causal estimates or nationally representative results."
+        ]
       ]
     }
   },
@@ -46,10 +70,22 @@
       "context": "Sistematización regional orientada al ODS 6.2.",
       "intro": "Una revisión regional de intervenciones de saneamiento y de las condiciones necesarias para mantener su uso en comunidades con brechas de acceso.",
       "sections": [
-        ["Objetivo", "Identificar prácticas y aprendizajes útiles para eliminar la defecación al aire libre en América Latina y el Caribe. El informe examina experiencias de expansión del saneamiento y presta atención a los contextos rurales y a las poblaciones en situación de vulnerabilidad."],
-        ["Metodología", "La revisión integra literatura académica y documentos institucionales con entrevistas semiestructuradas a cuatro especialistas. El informe identifica 17 experiencias relevantes a partir de 13 estudios documentales y los aportes de los expertos. La comparación considera la evidencia de reducción de la práctica y la posibilidad de adaptar las intervenciones a otros territorios."],
-        ["Hallazgos", "Las experiencias revisadas destacan el valor de la participación comunitaria y del acompañamiento posterior a la instalación de los servicios. La falta de recursos para mantenimiento y la discontinuidad institucional pueden favorecer el abandono de las soluciones. Las entrevistas aportan evidencia sobre tecnologías adaptadas a la disponibilidad de agua y sobre modelos de servicio para zonas rurales y periurbanas."],
-        ["Recomendaciones y alcance", "El informe propone financiar la operación de los servicios, fortalecer las capacidades locales e incorporar el seguimiento del uso sostenido de las instalaciones. También plantea integrar los enfoques de género e interculturalidad en la implementación. La evidencia tiene distinta calidad entre experiencias; la sistematización aporta aprendizajes comparados y no estima un efecto causal común para todos los programas."]
+        [
+          "Objetivo",
+          "Identificar prácticas y aprendizajes útiles para eliminar la defecación al aire libre en América Latina y el Caribe. El informe examina experiencias de expansión del saneamiento y presta atención a los contextos rurales y a las poblaciones en situación de vulnerabilidad."
+        ],
+        [
+          "Metodología",
+          "La revisión integra literatura académica y documentos institucionales con entrevistas semiestructuradas a cuatro especialistas. El informe identifica 17 experiencias relevantes a partir de 13 estudios documentales y los aportes de los expertos. La comparación considera la evidencia de reducción de la práctica y la posibilidad de adaptar las intervenciones a otros territorios."
+        ],
+        [
+          "Hallazgos",
+          "Las experiencias revisadas destacan el valor de la participación comunitaria y del acompañamiento posterior a la instalación de los servicios. La falta de recursos para mantenimiento y la discontinuidad institucional pueden favorecer el abandono de las soluciones. Las entrevistas aportan evidencia sobre tecnologías adaptadas a la disponibilidad de agua y sobre modelos de servicio para zonas rurales y periurbanas."
+        ],
+        [
+          "Recomendaciones y alcance",
+          "El informe propone financiar la operación de los servicios, fortalecer las capacidades locales e incorporar el seguimiento del uso sostenido de las instalaciones. También plantea integrar los enfoques de género e interculturalidad en la implementación. La evidencia tiene distinta calidad entre experiencias; la sistematización aporta aprendizajes comparados y no estima un efecto causal común para todos los programas."
+        ]
       ]
     },
     "en": {
@@ -60,10 +96,22 @@
       "context": "Regional evidence review aligned with SDG 6.2.",
       "intro": "A regional review of sanitation interventions and the conditions needed to sustain their use in communities facing access gaps.",
       "sections": [
-        ["Objective", "Identify practices and lessons that can support the elimination of open defecation in Latin America and the Caribbean. The report examines sanitation expansion, with attention to rural contexts and populations facing vulnerability."],
-        ["Methods", "The review combines academic and institutional literature with semi-structured interviews with four specialists. It identifies 17 relevant experiences from 13 documentary studies and expert contributions. The comparison considers evidence of reduced open defecation and the potential to adapt interventions to other territories."],
-        ["Findings", "The reviewed experiences highlight community participation and support after facilities are installed. Maintenance funding gaps and institutional discontinuity can lead to abandonment. Interviews provide insights into technologies suited to local water availability and service models for rural and peri-urban areas."],
-        ["Recommendations and scope", "The report recommends funding service operations, strengthening local capacity and monitoring sustained use of facilities. It also calls for gender and intercultural approaches in implementation. Evidence quality varies across experiences; the review offers comparative lessons rather than a common causal impact estimate for all programmes."]
+        [
+          "Objective",
+          "Identify practices and lessons that can support the elimination of open defecation in Latin America and the Caribbean. The report examines sanitation expansion, with attention to rural contexts and populations facing vulnerability."
+        ],
+        [
+          "Methods",
+          "The review combines academic and institutional literature with semi-structured interviews with four specialists. It identifies 17 relevant experiences from 13 documentary studies and expert contributions. The comparison considers evidence of reduced open defecation and the potential to adapt interventions to other territories."
+        ],
+        [
+          "Findings",
+          "The reviewed experiences highlight community participation and support after facilities are installed. Maintenance funding gaps and institutional discontinuity can lead to abandonment. Interviews provide insights into technologies suited to local water availability and service models for rural and peri-urban areas."
+        ],
+        [
+          "Recommendations and scope",
+          "The report recommends funding service operations, strengthening local capacity and monitoring sustained use of facilities. It also calls for gender and intercultural approaches in implementation. Evidence quality varies across experiences; the review offers comparative lessons rather than a common causal impact estimate for all programmes."
+        ]
       ]
     }
   },
@@ -79,8 +127,14 @@
       "context": "Investigaciones CeCo",
       "intro": "Competencia entre aerolíneas tradicionales y operadores de bajo costo.",
       "sections": [
-        ["Enfoque", "Combina datos de pasajeros de la DGAC e índices de concentración con modelos de predación y diferenciación vertical."],
-        ["Conclusión y alcance", "Interpreta la adaptación de tarifas y servicios ante una demanda low-cost creciente. La evidencia es descriptiva e ilustrativa; no estima un efecto causal de la entrada."]
+        [
+          "Enfoque",
+          "Combina datos de pasajeros de la DGAC e índices de concentración con modelos de predación y diferenciación vertical."
+        ],
+        [
+          "Conclusión y alcance",
+          "Interpreta la adaptación de tarifas y servicios ante una demanda low-cost creciente. La evidencia es descriptiva e ilustrativa; no estima un efecto causal de la entrada."
+        ]
       ]
     },
     "en": {
@@ -91,8 +145,14 @@
       "context": "CeCo Research",
       "intro": "Competition between traditional airlines and low-cost carriers.",
       "sections": [
-        ["Approach", "Combines DGAC passenger data and concentration indices with models of predation and vertical differentiation."],
-        ["Conclusion and scope", "Interprets fare and service adaptation as low-cost demand expands. Evidence is descriptive and illustrative; it does not estimate a causal entry effect."]
+        [
+          "Approach",
+          "Combines DGAC passenger data and concentration indices with models of predation and vertical differentiation."
+        ],
+        [
+          "Conclusion and scope",
+          "Interprets fare and service adaptation as low-cost demand expands. Evidence is descriptive and illustrative; it does not estimate a causal entry effect."
+        ]
       ]
     }
   },
@@ -108,8 +168,14 @@
       "context": "Gestión · Te lo cuento fácil",
       "intro": "Una explicación del retroceso del mercado cripto y su relación con la incertidumbre económica.",
       "sections": [
-        ["Enfoque", "Compara el criptoinvierno con una recesión y examina la preferencia por activos percibidos como más estables."],
-        ["Aporte y alcance", "Aborda la especulación y la necesidad de informarse antes de invertir. Es divulgación económica de 2022, sin una estimación econométrica ni una fecha prevista de recuperación."]
+        [
+          "Enfoque",
+          "Compara el criptoinvierno con una recesión y examina la preferencia por activos percibidos como más estables."
+        ],
+        [
+          "Aporte y alcance",
+          "Aborda la especulación y la necesidad de informarse antes de invertir. Es divulgación económica de 2022, sin una estimación econométrica ni una fecha prevista de recuperación."
+        ]
       ]
     },
     "en": {
@@ -120,8 +186,308 @@
       "context": "Gestión · Te lo cuento fácil",
       "intro": "An explanation of the crypto downturn and its relationship with economic uncertainty.",
       "sections": [
-        ["Approach", "Compares crypto winter with recession and examines preferences for assets perceived as more stable."],
-        ["Contribution and scope", "Discusses speculation and informed investment decisions. This is commentary from 2022, without an econometric estimate or a predicted recovery date."]
+        [
+          "Approach",
+          "Compares crypto winter with recession and examines preferences for assets perceived as more stable."
+        ],
+        [
+          "Contribution and scope",
+          "Discusses speculation and informed investment decisions. This is commentary from 2022, without an econometric estimate or a predicted recovery date."
+        ]
+      ]
+    }
+  },
+  {
+    "id": "visor-publico",
+    "url": null,
+    "documentationPending": true,
+    "status": "pending",
+    "es": {
+      "title": "Visor Público",
+      "type": "Herramienta de innovación pública",
+      "date": "",
+      "intro": "Producto final del curso de la PUCP y proyecto finalista del Diplomado en Gobernabilidad e Innovación Pública.",
+      "scope": "",
+      "context": "",
+      "sections": [
+        [
+          "Sobre el trabajo",
+          "El proyecto forma parte de mi experiencia en innovación pública. Fue presentado como producto final del curso de la PUCP y alcanzó la condición de finalista en el diplomado."
+        ],
+        [
+          "Documentación pendiente",
+          "Se debe subir la ficha del proyecto y compartir el enlace directo de Visor Público para habilitar el acceso. Faltan la descripción funcional, el alcance de mi participación y los resultados documentados."
+        ]
+      ]
+    },
+    "en": {
+      "title": "Visor Público",
+      "type": "Public innovation tool",
+      "date": "",
+      "intro": "Final project for the PUCP course and a finalist in the Diploma in Governance and Public Innovation.",
+      "scope": "",
+      "context": "",
+      "sections": [
+        [
+          "About the work",
+          "The project is part of my public innovation experience. It was submitted as the final product of the PUCP course and reached finalist status in the diploma programme."
+        ],
+        [
+          "Documentation needed",
+          "Upload the project brief and provide the direct Visor Público URL to enable access. Its functionality, my contribution and documented results are still needed."
+        ]
+      ]
+    }
+  },
+  {
+    "id": "ressi",
+    "url": null,
+    "documentationPending": true,
+    "status": "pending",
+    "es": {
+      "title": "Ressi: herramienta de extracción de datos",
+      "type": "Herramienta de datos",
+      "date": "",
+      "intro": "Scraper para presentar sus aportes y resultados documentados.",
+      "scope": "",
+      "context": "",
+      "sections": [
+        [
+          "Sobre el trabajo",
+          "Ressi es una herramienta de extracción de datos. La ficha recogerá su finalidad y los aportes al proceso de obtención de información cuando se disponga de la documentación."
+        ],
+        [
+          "Documentación pendiente",
+          "Se debe subir la documentación o compartir el repositorio de Ressi. Se necesitan las fuentes consultadas, el alcance del scraper, mi participación y los resultados verificables."
+        ]
+      ]
+    },
+    "en": {
+      "title": "Ressi: data extraction tool",
+      "type": "Data tool",
+      "date": "",
+      "intro": "A scraper overview for presenting its documented contributions and results.",
+      "scope": "",
+      "context": "",
+      "sections": [
+        [
+          "About the work",
+          "Ressi is a data extraction tool. This overview will describe its purpose and contribution to information collection once documentation is available."
+        ],
+        [
+          "Documentation needed",
+          "Upload the documentation or share the Ressi repository. Data sources, scraper scope, my contribution and verifiable results are needed."
+        ]
+      ]
+    }
+  },
+  {
+    "id": "tesis-ml-priorizacion",
+    "url": null,
+    "documentationPending": true,
+    "status": "review",
+    "es": {
+      "title": "Priorización de sistemas de agua mediante aprendizaje automático",
+      "type": "Tesis en revisión",
+      "date": "",
+      "intro": "Investigación en revisión sobre el uso de machine learning para priorizar sistemas de agua.",
+      "scope": "",
+      "context": "",
+      "sections": [
+        [
+          "Sobre el trabajo",
+          "La tesis aborda la priorización de sistemas de agua con herramientas de aprendizaje automático. Se encuentra en revisión."
+        ],
+        [
+          "Documentación pendiente",
+          "Se debe subir la versión de la tesis en revisión para completar el objetivo, los datos, la metodología y los resultados sin anticipar conclusiones."
+        ]
+      ]
+    },
+    "en": {
+      "title": "Prioritising water systems using machine learning",
+      "type": "Thesis under review",
+      "date": "",
+      "intro": "Research under review on using machine learning to prioritise water systems.",
+      "scope": "",
+      "context": "",
+      "sections": [
+        [
+          "About the work",
+          "The thesis addresses water system prioritisation using machine learning. It is currently under review."
+        ],
+        [
+          "Documentation needed",
+          "Upload the thesis version under review to complete the objective, data, methods and findings without anticipating conclusions."
+        ]
+      ]
+    }
+  },
+  {
+    "id": "tesis-cloracion-atm",
+    "url": null,
+    "documentationPending": true,
+    "status": "pending",
+    "es": {
+      "title": "Cloración y apoyo de las Áreas Técnicas Municipales",
+      "type": "Tesis de licenciatura",
+      "date": "",
+      "intro": "Investigación de licenciatura sobre cloración y apoyo de las Áreas Técnicas Municipales (ATM).",
+      "scope": "",
+      "context": "",
+      "sections": [
+        [
+          "Sobre el trabajo",
+          "Esta tesis estudia la cloración y el apoyo de las ATM. Se presenta como un trabajo distinto de la nota técnica de Water For People incluida en este portafolio."
+        ],
+        [
+          "Documentación pendiente",
+          "Se debe subir la tesis de licenciatura para confirmar el título definitivo, la autoría, el ámbito de estudio y sus resultados. No se trasladan resultados de otros documentos a esta ficha."
+        ]
+      ]
+    },
+    "en": {
+      "title": "Chlorination and municipal technical support",
+      "type": "Undergraduate thesis",
+      "date": "",
+      "intro": "Undergraduate research on chlorination and support from municipal technical units (ATM).",
+      "scope": "",
+      "context": "",
+      "sections": [
+        [
+          "About the work",
+          "This thesis studies chlorination and ATM support. It is listed separately from the Water For People technical note in this portfolio."
+        ],
+        [
+          "Documentation needed",
+          "Upload the undergraduate thesis to confirm its final title, authorship, study scope and findings. Results from other documents are not attributed to this work."
+        ]
+      ]
+    }
+  },
+  {
+    "id": "tesis-cloracion-edas",
+    "url": null,
+    "documentationPending": true,
+    "status": "preliminary",
+    "es": {
+      "title": "Cloración y enfermedades diarreicas agudas (EDAS)",
+      "type": "Tesis",
+      "date": "",
+      "intro": "Tercera tesis sobre cloración y EDAS. Sus resultados aún son preliminares.",
+      "scope": "",
+      "context": "",
+      "sections": [
+        [
+          "Sobre el trabajo",
+          "La investigación aborda la cloración y las enfermedades diarreicas agudas. Los resultados aún son preliminares y no se presentan como conclusiones definitivas."
+        ],
+        [
+          "Documentación pendiente",
+          "Se debe subir el avance de la tesis para describir la pregunta de investigación, los datos y el método utilizado, junto con los resultados preliminares y sus limitaciones."
+        ]
+      ]
+    },
+    "en": {
+      "title": "Chlorination and acute diarrhoeal diseases (EDAS)",
+      "type": "Thesis",
+      "date": "",
+      "intro": "A third thesis on chlorination and EDAS. Findings remain preliminary.",
+      "scope": "",
+      "context": "",
+      "sections": [
+        [
+          "About the work",
+          "The research addresses chlorination and acute diarrhoeal diseases. Findings are preliminary and are not presented as final conclusions."
+        ],
+        [
+          "Documentation needed",
+          "Upload the thesis draft to describe the research question, data and methods, alongside the preliminary findings and their limitations."
+        ]
+      ]
+    }
+  },
+  {
+    "id": "talleres-pfc",
+    "url": null,
+    "documentationPending": true,
+    "status": "pending",
+    "es": {
+      "title": "Talleres PFC",
+      "type": "Talleres",
+      "date": "",
+      "intro": "Ficha preparada para documentar los talleres PFC.",
+      "scope": "",
+      "context": "",
+      "sections": [
+        [
+          "Sobre el trabajo",
+          "El portafolio incorpora un espacio para presentar los talleres PFC y mi participación."
+        ],
+        [
+          "Documentación pendiente",
+          "Se deben subir los documentos o materiales de los talleres y precisar el significado de PFC. Faltan los objetivos, los participantes, mi función y los resultados."
+        ]
+      ]
+    },
+    "en": {
+      "title": "PFC workshops",
+      "type": "Workshops",
+      "date": "",
+      "intro": "An overview prepared for documenting the PFC workshops.",
+      "scope": "",
+      "context": "",
+      "sections": [
+        [
+          "About the work",
+          "The portfolio includes a space to present the PFC workshops and my involvement."
+        ],
+        [
+          "Documentation needed",
+          "Upload workshop documents or materials and clarify what PFC stands for. Objectives, participants, my role and outcomes are still needed."
+        ]
+      ]
+    }
+  },
+  {
+    "id": "sftp",
+    "url": null,
+    "documentationPending": true,
+    "status": "pending",
+    "es": {
+      "title": "SFTP",
+      "type": "Proyecto",
+      "date": "",
+      "intro": "Ficha preparada para presentar el proyecto SFTP.",
+      "scope": "",
+      "context": "",
+      "sections": [
+        [
+          "Sobre el trabajo",
+          "SFTP se incorpora como una ficha pendiente de documentación."
+        ],
+        [
+          "Documentación pendiente",
+          "Se deben subir los documentos o compartir el enlace del proyecto y precisar el significado de SFTP. Se necesita conocer su finalidad, mi participación y los resultados antes de completar la ficha."
+        ]
+      ]
+    },
+    "en": {
+      "title": "SFTP",
+      "type": "Project",
+      "date": "",
+      "intro": "An overview prepared for presenting the SFTP project.",
+      "scope": "",
+      "context": "",
+      "sections": [
+        [
+          "About the work",
+          "SFTP is included as an entry pending documentation."
+        ],
+        [
+          "Documentation needed",
+          "Upload the documents or share the project link and clarify what SFTP stands for. Its purpose, my involvement and results are needed before the overview can be completed."
+        ]
       ]
     }
   }

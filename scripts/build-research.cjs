@@ -1,18 +1,42 @@
-const fs=require('fs'),path=require('path');
-const root=path.resolve(__dirname,'..');
-const items=JSON.parse(fs.readFileSync(path.join(root,'research-data.json'),'utf8'));
-const escape=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-for(const lang of ['es','en']){
- const es=lang==='es',t=(a,b)=>es?a:b,home=es?'index-es.html':'index.html',page=es?'research-es.html':'research.html';
- let homepage=fs.readFileSync(path.join(root,home),'utf8');
- if(!homepage.includes('assets/css/research.css'))homepage=homepage.replace('</head>','  <link href="assets/css/research.css" rel="stylesheet">\n</head>');
- const previews=items.map(item=>{const d=item[lang];return `<article class="research-preview"><div><span class="project-tag">${escape(d.type)}</span><p class="research-date">${escape(d.date)}</p></div><div><h3><a href="${page}#${item.id}">${escape(d.title)}</a></h3><p class="research-preview-author">${escape(item.authors)}</p><a href="${page}#${item.id}">${t('Ver ficha completa','View full overview')} ↗</a></div></article>`}).join('\n');
- homepage=homepage.replace(/<section id="projects"[\s\S]*?<\/section>/,`<section id="projects" class="section"><div class="section-title"><h2>${t('Investigaciones y publicaciones','Research and publications')}</h2><p>${t('Trabajos sobre agua y saneamiento, competencia económica y mercados financieros. Consulta las fichas completas y accede a los documentos originales.','Work on water and sanitation, economic competition and financial markets. Explore the full overviews and access the original documents.')}</p></div><div class="research-preview-list">${previews}</div><a class="button research-all" href="${page}">${t('Explorar todas las publicaciones','Explore all publications')} ↗</a></section>`);
- fs.writeFileSync(path.join(root,home),homepage);
- const head=homepage.match(/<head>([\s\S]*?)<\/head>/)[1].replace(/<title>.*?<\/title>/,`<title>${t('Investigaciones y publicaciones','Research and publications')} | Andrés Soto</title>`).replace(/<meta name="description"[^>]*>/,`<meta name="description" content="${t('Investigaciones de Andrés Soto sobre saneamiento rural, cloración, competencia aérea y criptoactivos. Resúmenes, métodos y documentos originales.','Research by Andrés Soto on rural sanitation, chlorination, airline competition and cryptoassets. Summaries, methods and original documents.')}">`);
- const header=homepage.match(/<header class="brand-panel">[\s\S]*?<\/header>/)[0].replace('href="#hero"',`href="${home}"`);
- const records=items.map(item=>{const d=item[lang];return `<article id="${item.id}" class="research-record" aria-labelledby="title-${item.id}"><div class="research-record-header"><span class="project-tag">${escape(d.type)}</span><span class="research-date">${escape(d.date)}</span></div><h2 id="title-${item.id}">${escape(d.title)}</h2><p class="research-intro">${escape(d.intro)}</p><div class="research-record-grid"><aside class="research-metadata" aria-label="${t('Datos de la publicación','Publication information')}"><dl><dt>${item.leadAuthor?t('Autor principal','Lead author'):t('Autoría','Authors')}</dt><dd>${escape(item.authors)}</dd><dt>${t('Ámbito','Scope')}</dt><dd>${escape(d.scope)}</dd><dt>${t('Contexto de publicación','Publication context')}</dt><dd>${escape(d.context)}</dd><dt>${t('Idioma del documento','Document language')}</dt><dd>${t('Español','Spanish')}</dd></dl><a class="button" href="${escape(item.url)}" target="_blank" rel="noopener noreferrer">${t('Leer documento original','Read original document')} ↗</a></aside><div class="research-copy">${d.sections.map(([title,text])=>`<section><h3>${escape(title)}</h3><p>${escape(text)}</p></section>`).join('')}<a href="#research-index">${t('Volver al índice','Back to index')} ↑</a></div></div></article>`}).join('\n');
- const nav=items.map(item=>`<a href="#${item.id}">${escape(item[lang].title)}</a>`).join('');
- const footer=homepage.match(/<footer[\s\S]*?<\/footer>/)[0];
- fs.writeFileSync(path.join(root,page),`<!DOCTYPE html>\n<html lang="${lang}"><head>${head}</head><body class="research-page"><a class="skip-link" href="#research-index">${t('Saltar al contenido','Skip to content')}</a>${header}<main class="main"><section id="research-index" class="section research-header"><div class="page-tools"><a href="${home}#projects">← ${t('Volver al portafolio','Back to portfolio')}</a><nav aria-label="${t('Idioma','Language')}"><a href="research-es.html" ${es?'aria-current="page"':''}>ES</a> / <a href="research.html" ${!es?'aria-current="page"':''}>EN</a></nav></div><p class="eyebrow">ANDRÉS SOTO</p><h1>${t('Investigaciones<br>y publicaciones','Research<br>and publications')}</h1><p class="research-deck">${t('Evidencia y análisis para comprender los servicios públicos y los mercados.','Evidence and analysis to understand public services and markets.')}</p><nav class="research-index-links" aria-label="${t('Índice de publicaciones','Publication index')}">${nav}</nav></section>${records}</main>${footer}</body></html>\n`);
+const fs = require('fs');
+const path = require('path');
+const root = path.resolve(__dirname, '..');
+const items = JSON.parse(fs.readFileSync(path.join(root, 'research-data.json'), 'utf8'));
+const escape = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+for (const lang of ['es', 'en']) {
+  const es = lang === 'es', t = (a, b) => es ? a : b;
+  const home = es ? 'index-es.html' : 'index.html', page = es ? 'research-es.html' : 'research.html';
+  const heading = t('Investigaciones y proyectos', 'Research and projects');
+  const status = item => item.status === 'preliminary' ? t('Resultados preliminares', 'Preliminary findings')
+    : item.documentationPending ? t('Documentación pendiente', 'Documentation pending') : '';
+  const badge = item => status(item) ? `<span class="project-tag record-status">${escape(status(item))}</span>` : '';
+  let homepage = fs.readFileSync(path.join(root, home), 'utf8');
+  if (!homepage.includes('assets/css/research.css')) homepage = homepage.replace('</head>', '  <link href="assets/css/research.css" rel="stylesheet">\n</head>');
+  const previews = items.map(item => {
+    const d = item[lang];
+    return `<article class="research-preview"><div><span class="project-tag">${escape(d.type)}</span>${d.date ? `<p class="research-date">${escape(d.date)}</p>` : ''}${badge(item)}</div><div><h3><a href="${page}#${item.id}">${escape(d.title)}</a></h3>${item.authors ? `<p class="research-preview-author">${escape(item.authors)}</p>` : ''}<a href="${page}#${item.id}">${t('Ver ficha completa', 'View full overview')} ↗</a></div></article>`;
+  }).join('\n');
+  homepage = homepage.replace(/<section id="projects"[\s\S]*?<\/section>/,
+    `<section id="projects" class="section"><div class="section-title"><h2>${heading}</h2><p>${t('Con experiencia en el sector agua y saneamiento, competencia económica y procedimientos de innovación pública. En las siguientes fichas se podrán encontrar algunos de mis trabajos', 'My experience spans water and sanitation, economic competition and public innovation processes. The following overviews present a selection of my work.')}</p></div><div class="research-preview-list">${previews}</div><a class="button research-all" href="${page}">${t('Explorar todos los trabajos', 'Explore all work')} ↗</a></section>`);
+  fs.writeFileSync(path.join(root, home), homepage);
+  const head = homepage.match(/<head>([\s\S]*?)<\/head>/)[1]
+    .replace(/<title>.*?<\/title>/, `<title>${heading} | Andrés Soto</title>`)
+    .replace(/<meta name="description"[^>]*>/, `<meta name="description" content="${t('Investigaciones y proyectos de Andrés Soto en agua y saneamiento, ciencia de datos e innovación pública.', 'Research and projects by Andrés Soto in water and sanitation, data science and public innovation.')}">`);
+  const header = homepage.match(/<header class="brand-panel">[\s\S]*?<\/header>/)[0].replace('href="#hero"', `href="${home}"`);
+  const records = items.map(item => {
+    const d = item[lang];
+    const metadata = [
+      [item.leadAuthor ? t('Autor principal', 'Lead author') : t('Autoría', 'Authors'), item.authors],
+      [t('Ámbito', 'Scope'), d.scope],
+      [t('Contexto del trabajo', 'Work context'), d.context],
+      [t('Idioma del documento', 'Document language'), item.url ? t('Español', 'Spanish') : null]
+    ].filter(([, value]) => value).map(([label, value]) => `<dt>${label}</dt><dd>${escape(value)}</dd>`).join('');
+    const source = item.url
+      ? `<a class="button" href="${escape(item.url)}" target="_blank" rel="noopener noreferrer">${t('Leer documento original', 'Read original document')} ↗</a>`
+      : `<p class="record-missing-source">${t('Se deben subir los documentos para completar esta ficha.', 'Documents need to be uploaded to complete this overview.')}${item.id === 'visor-publico' ? ' ' + t('También falta el enlace directo a Visor Público.', 'The direct Visor Público link is also needed.') : ''}</p>`;
+    return `<article id="${item.id}" class="research-record" aria-labelledby="title-${item.id}"><div class="research-record-header"><span class="project-tag">${escape(d.type)}</span>${badge(item)}${d.date ? `<span class="research-date">${escape(d.date)}</span>` : ''}</div><h2 id="title-${item.id}">${escape(d.title)}</h2><p class="research-intro">${escape(d.intro)}</p><div class="research-record-grid"><aside class="research-metadata" aria-label="${t('Datos del trabajo', 'Work information')}">${metadata ? `<dl>${metadata}</dl>` : ''}${source}</aside><div class="research-copy">${d.sections.map(([title, text]) => `<section><h3>${escape(title)}</h3><p>${escape(text)}</p></section>`).join('')}<a href="#research-index">${t('Volver al índice', 'Back to index')} ↑</a></div></div></article>`;
+  }).join('\n');
+  const nav = items.map(item => `<a href="#${item.id}">${escape(item[lang].title)}</a>`).join('');
+  const footer = homepage.match(/<footer[\s\S]*?<\/footer>/)[0];
+  fs.writeFileSync(path.join(root, page), `<!DOCTYPE html>\n<html lang="${lang}"><head>${head}</head><body class="research-page"><a class="skip-link" href="#research-index">${t('Saltar al contenido', 'Skip to content')}</a>${header}<main class="main"><section id="research-index" class="section research-header"><div class="page-tools"><a href="${home}#projects">← ${t('Volver al portafolio', 'Back to portfolio')}</a><nav aria-label="${t('Idioma', 'Language')}"><a href="research-es.html" ${es ? 'aria-current="page"' : ''}>ES</a> / <a href="research.html" ${!es ? 'aria-current="page"' : ''}>EN</a></nav></div><p class="eyebrow">ANDRÉS SOTO</p><h1>${t('Investigaciones<br>y proyectos', 'Research<br>and projects')}</h1><p class="research-deck">${t('Evidencia y herramientas para los servicios públicos y la innovación.', 'Evidence and tools for public services and innovation.')}</p><nav class="research-index-links" aria-label="${t('Índice de trabajos', 'Work index')}">${nav}</nav></section>${records}</main>${footer}</body></html>\n`);
 }
